@@ -11,7 +11,7 @@
 ## Cas 1: Figma
 
 
-![Icona de Figma](https://unsplash.com/es/fotos/una-imagen-de-una-sustancia-colorida-flotando-en-el-aire-cfYWbIZLOF8)
+![Icona de Figma](https://github.com/user-attachments/assets/bed619b1-907f-406c-ad97-8acae5188372)
 
 
 Figma va ser llançat oficialment el 27 de setembre de 2016 gràcies als seus creadors, Dylan Field i Evan Wallace. Va néixer amb el propòsit de ser una eina destinada al disseny de prototips i editor de gràfics vectorials. En el llibre *El software toma el mando*, Lev Manovich analitza programaris com Photoshop o After Effects. Figma representa un pas més enllà en el programari, ja que marca una fita en el món del disseny web i UX/UI. A diferència de les aplicacions tradicionals d'escriptori que requereixen instal·lacions locals i generen arxius aïllats, Figma va partir sent una aplicació basada en el núvol que permet a múltiples usuaris editar la mateixa taula de treball en temps real gràcies a la tecnologia de WebGL i WebAssembly, oferint un rendiment gràfic fluid directament des del navegador.
