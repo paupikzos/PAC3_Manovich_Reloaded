@@ -48,6 +48,12 @@ En definitiva, Disco Elysium posa sobre la taula un vessant de la hibridació ce
 
 ### Referències i Bibliografia
 * Manovich, Lev. (2013). El Software toma el mando. Barcelona: Editorial UOC.
+* Figma. (s. d.-a). *Diseño a código*. Disponible a: <https://www.figma.com/es-es/soluciones/diseno-a-codigo/> [Consulta: 12 desembre 2026].
+* Figma. (s. d.-b). *¿Qué es Figma?* Figma Learn - Centro de ayuda. Disponible a: <https://help.figma.com/hc/es-419/articles/14563969806359--Qu%C3%A9-es-Figma> [Consulta: 12 desembre 2026].
+* Wikipedia. (s. d.). *Figma*. Disponible a: <https://en.wikipedia.org/wiki/Figma> [Consulta: 12 desembre 2026].
+* Disco Elysium. (s. d.). *Disco Elysium — Official Website*. Disponible a: <https://discoelysium.com/> [Consulta: 12 desembre 2026].
+* Vandal. (s. d.). *Análisis de Disco Elysium*. Disponible a: <https://vandal.elespanol.com/analisis/pc/disco-elysium/77712#p-13> [Consulta: 12 desembre 2026].
+* Wikipedia. (s. d.). *Disco Elysium*. Disponible a: <https://en.wikipedia.org/wiki/Disco_Elysium> [Consulta: 12 desembre 2026].
 
 
 ---
